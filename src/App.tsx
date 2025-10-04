@@ -1,6 +1,6 @@
 import { Outlet } from 'react-router-dom';
 
-import { EventsProvider } from './context/EventsContext';
+import { EventsProvider } from './context/EventsContext.tsx';
 import Navbar from './components/layout/Navbar';
 import Footer from './components/layout/Footer';
 
