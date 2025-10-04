@@ -16,7 +16,7 @@ export default function NotFound() {
 
   return (
     <div className='mx-auto max-w-3xl flex h-full items-center justify-center px-4 py-16'>
-      <div className='relative overflow-hidden rounded-3xl shadow-xl bg-white shadow-sm'>
+      <div className='relative overflow-hidden rounded-3xl shadow-xl bg-white'>
         <div className='p-8 sm:p-10'>
           <div className='mb-6 inline-flex h-14 w-14 items-center justify-center rounded-2xl bg-gray-100 text-2xl'>
             <Ban className='text-red-500' />

@@ -35,7 +35,7 @@ export default function Contact() {
 
       <div className='grid grid-cols-1 gap-6 lg:grid-cols-2'>
         <div className='space-y-6'>
-          <div className='rounded-2xl shadow-md bg-white p-6 shadow-sm'>
+          <div className='rounded-2xlbg-white p-6 shadow-sm'>
             <h2 className='mb-4 text-lg font-semibold'>Get in touch</h2>
             <ul className='space-y-3 text-gray-700'>
               <li className='flex items-center gap-2'>
@@ -58,7 +58,7 @@ export default function Contact() {
           </div>
 
           {/* Form */}
-          <div className='rounded-2xl shadow-md bg-white p-6 shadow-sm'>
+          <div className='rounded-2xlbg-white p-6 shadow-sm'>
             <h2 className='mb-4 text-lg font-semibold'>Send a message</h2>
             <form onSubmit={onSubmit} className='grid grid-cols-1 gap-4'>
               <div>
@@ -70,7 +70,6 @@ export default function Contact() {
                   onChange={(e) => setName(e.target.value)}
                   placeholder='Your name'
                   className='mt-1 w-full rounded-lg shadow-md px-3 py-2 outline-none focus:ring-2 focus:ring-indigo-600'
-                  required
                 />
               </div>
 
@@ -84,7 +83,6 @@ export default function Contact() {
                   onChange={(e) => setEmail(e.target.value)}
                   placeholder='you@example.com'
                   className='mt-1 w-full rounded-lg shadow-md px-3 py-2 outline-none focus:ring-2 focus:ring-indigo-600'
-                  required
                 />
               </div>
 
@@ -98,7 +96,6 @@ export default function Contact() {
                   rows={4}
                   placeholder='How can we help?'
                   className='mt-1 w-full rounded-lg shadow-md px-3 py-2 outline-none focus:ring-2 focus:ring-indigo-600'
-                  required
                 />
               </div>
 
@@ -115,7 +112,7 @@ export default function Contact() {
           </div>
         </div>
 
-        <div className='rounded-2xl shadow-md bg-white p-6 shadow-sm'>
+        <div className='rounded-2xl bg-white p-6 shadow-sm'>
           <h2 className='mb-3 text-lg font-semibold'>Our location</h2>
           <ContactMap />
           <p className='mt-2 text-sm text-gray-600'>

@@ -7,7 +7,7 @@ type Props = { event: Event };
 
 export default function EventCard({ event }: Props) {
   return (
-    <article className='h-full rounded-2xl shadow-lg bg-white p-5 shadow-sm hover:shadow-md transition'>
+    <article className='h-full rounded-2xl shadow-sm bg-white p-5 hover:shadow-md transition'>
       <div className='flex items-start justify-between gap-4'>
         <div>
           <h3 className='text-lg font-semibold'>{event.title}</h3>

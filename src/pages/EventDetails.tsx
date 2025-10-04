@@ -48,7 +48,7 @@ export default function EventDetails() {
       </div>
 
       <div className='grid grid-cols-1 gap-6 lg:grid-cols-2'>
-        <div className='rounded-2xl shadow-md bg-white p-6 shadow-sm'>
+        <div className='rounded-2xl bg-white p-6 shadow-sm'>
           <div className='flex flex-col justify-between gap-4 sm:flex-row sm:items-start'>
             <div>
               <h1 className='text-2xl font-semibold'>{event.title}</h1>
@@ -86,7 +86,7 @@ export default function EventDetails() {
       </div>
 
       {event.teams?.length ? (
-        <div className='rounded-2xl shadow-md bg-white p-6 shadow-sm'>
+        <div className='rounded-2xl bg-white p-6 shadow-sm'>
           <div className='mb-4 flex items-center gap-2'>
             <Users className='h-5 w-5 text-gray-600' />
             <h2 className='text-lg font-semibold'>Teams & players</h2>
@@ -134,7 +134,7 @@ function EventMap({
   const center = { lat, lng };
 
   return (
-    <div className='rounded-2xl shadow-md bg-white p-6 shadow-sm'>
+    <div className='rounded-2xl bg-white p-6 shadow-sm'>
       <h2 className='mb-3 text-lg font-semibold'>Location</h2>
       <div className='overflow-hidden rounded-xl shadow-md'>
         {!isLoaded ? (
@@ -148,7 +148,7 @@ function EventMap({
             zoom={14}
             options={{ streetViewControl: false, mapTypeControl: false }}
           >
-            <Marker position={center} title={label} />
+            <Marker position={center} />
           </GoogleMap>
         )}
       </div>

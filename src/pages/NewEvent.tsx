@@ -66,7 +66,6 @@ export default function NewEvent() {
               value={title}
               onChange={(e) => setTitle(e.target.value)}
               placeholder='e.g., Belgrade Basketball Cup'
-              required
             />
           </div>
 
@@ -96,7 +95,6 @@ export default function NewEvent() {
               className='mt-1 w-full rounded-lg border border-gray-300 px-3 py-2 outline-none focus:ring-2 focus:ring-indigo-600'
               value={date}
               onChange={(e) => setDate(e.target.value)}
-              required
             />
           </div>
 
@@ -109,7 +107,6 @@ export default function NewEvent() {
               className='mt-1 w-full rounded-lg border border-gray-300 px-3 py-2 outline-none focus:ring-2 focus:ring-indigo-600'
               value={time}
               onChange={(e) => setTime(e.target.value)}
-              required
             />
           </div>
 
