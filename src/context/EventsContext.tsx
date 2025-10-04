@@ -5,7 +5,6 @@ import React, {
   useMemo,
   useState,
 } from 'react';
-
 import { type Event as EventType } from '../types/event';
 import { defaultEvents } from '../data/defaultEvents';
 
@@ -47,23 +46,24 @@ export function EventsProvider({ children }: { children: React.ReactNode }) {
     }
   }, []);
 
-  useEffect(() => {
-    try {
-      localStorage.setItem('sports.org/events', JSON.stringify(events));
-    } catch {}
-  }, [events]);
-
   const api = useMemo<EventsContextValue>(
     () => ({
       events,
       addEvent: (e) => {
         setEvents((prev) => {
           if (prev.some((x) => x.id === e.id)) return prev;
-          return [...prev, e].sort((a, b) => {
+
+          const next = [...prev, e].sort((a, b) => {
             const ad = new Date(`${a.date}T${a.time}`).getTime();
             const bd = new Date(`${b.date}T${b.time}`).getTime();
             return ad - bd;
           });
+
+          try {
+            localStorage.setItem('sports.org/events', JSON.stringify(next));
+          } catch {}
+
+          return next;
         });
       },
     }),
