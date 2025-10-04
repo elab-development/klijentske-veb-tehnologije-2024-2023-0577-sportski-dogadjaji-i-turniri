@@ -1,12 +1,15 @@
-// src/models/Event.ts
-import { type Event as EventType, type Team } from '../types/event';
+import {
+  type Event as EventType,
+  type Location,
+  type Team,
+} from '../types/event';
 
 export class Event implements EventType {
   id!: string;
   title!: string;
   description!: string;
   sport!: string;
-  location!: string;
+  location!: Location;
   date!: string;
   time!: string;
   teams!: Team[];
