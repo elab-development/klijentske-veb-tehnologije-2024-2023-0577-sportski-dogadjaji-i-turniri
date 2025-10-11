@@ -20,7 +20,7 @@ export default function Footer() {
               <Mail className='h-4 w-4' aria-hidden='true' /> Email
             </a>
             <a
-              href='https://github.com/'
+              href='https://github.com/elab-development/klijentske-veb-tehnologije-2024-2023-0577-sportski-dogadjaji-i-turniri '
               target='_blank'
               rel='noopener noreferrer'
               className='flex items-center gap-1 hover:text-white transition'
